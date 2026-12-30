@@ -1,6 +1,6 @@
 ---
 name: Dirk Bakker
-years: February 14, 1914- August 14, 1965
+years: February 14, 1914 - August 14, 1965
 artworks:
   - image: /assets/uploads/Dirk-Bakker-lr.jpg
     medium: Acrylic on Canvas
