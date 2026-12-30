@@ -14,7 +14,7 @@ homepage_teaser: >-
 featured_at: 2026-12-30
 homepage_override: false
 ---
-Born February 14, 1914, Dirk Bakker was known as a daydreamer and gentle soul with a strong sense of justice. One of four gay brothers in the Bakker family, he fought for the freedom of his people just like his big brother Sjoerd. The Bakker name was synonymous with resistance to the Nazis and the bravery of queer people. Facing harsh criticism from religion and society, they still fought back.
+Born February 14, 1914, Dirk Bakker was known as a daydreamer and gentle soul with a strong sense of justice. One of four gay brothers in the Bakker family, he fought for the freedom of his people just like his big brother [Sjoerd](/people/sjoerd-bakker/). The Bakker name was synonymous with resistance to the Nazis and the bravery of queer people. Facing harsh criticism from religion and society, they still fought back.
 
 As a young soldier, he witnessed the beginning of the Nazi invasion of the Netherlands while at his post in The Hague. During the fray, he was ordered to retreat and report to Hendrik Colijn, the former prime minister, to alert him to the invasion. The Germans were attempting to kidnap Queen Wilhelmina, but failed to reach the center of The Hague.
 
